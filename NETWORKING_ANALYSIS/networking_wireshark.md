@@ -39,7 +39,7 @@ Performed packet-level network traffic analysis using **Wireshark** on a live ca
 ### 3. DNS Query & Resolution Inspection
 * Filtered DNS traffic (`dns.flags.response == 0`) and inspected packet details to verify `PTR` queries (`7.1.168.192.in-addr.arpa` and `41.131.83.103.in-addr.arpa`), confirming resolution to `dns11.rapidnet.in`.
 
-![DNS Query Domain IP](SCREENshot/dns%20query%20domain&%20ip.png)
+![DNS Query Domain IP](SCREENshot/dns%20query%20domain&ip.png)
 
 ### 4. HTTP Protocol Inspection & Payload Hashing
 * Isolated unencrypted web traffic (`http.request`) to inspect the `GET / HTTP/1.1` request sent to `example.com` and documented the client `User-Agent`.
